@@ -1,0 +1,12 @@
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (4130, 'Otkritie Bank Arena', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (4260, 'Stadion Kaliningrad', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (4726, 'Saint-Petersburg Stadium', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (4259, 'Mordovia Arena', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (255, 'Stadion Luzhniki', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (4263, 'Stadion Nizhny Novgorod (Nizhniy Novgorod)', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (4261, '	Ekaterinburg Arena', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (256, '	Rostov Arena', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (249, '	Olimpiyskiy Stadion Fisht ', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (4258, 'Ak Bars Arena', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (4257, 'Volgograd Arena', NULL, 1784702211);
+INSERT INTO Estadio (EstadioID, Nombre, CIudadID, PaisID) VALUES (118023, '	Solidarnost Arena', NULL, 1784702211);

@@ -1,0 +1,3 @@
+INSERT INTO Partido (PartidoID, Nombre, Fecha, HoraInicio, Jornada, EtapaID, EstadioID, TemporadaID, ArbitroID, Grupo) VALUES (3889149, 'Semi-finals', DATE '1986-06-29', CAST('20:00:00' AS TIME), 3, 15, 4820, 54, NULL, NULL);
+INSERT INTO Partido (PartidoID, Nombre, Fecha, HoraInicio, Jornada, EtapaID, EstadioID, TemporadaID, ArbitroID, Grupo) VALUES (3889148, 'Semi-finals', DATE '1986-06-26', CAST('00:00:00' AS TIME), 2, 15, 4820, 54, 1009020, NULL);
+INSERT INTO Partido (PartidoID, Nombre, Fecha, HoraInicio, Jornada, EtapaID, EstadioID, TemporadaID, ArbitroID, Grupo) VALUES (3750191, 'Quarter-finals', DATE '1986-06-22', CAST('19:00:00' AS TIME), 1, 11, 4820, 54, 1900, NULL);
